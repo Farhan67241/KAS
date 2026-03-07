@@ -4,27 +4,75 @@
 <title>KAS Village Website</title>
 <style>
 body{
-  font-family: Arial;
-  text-align:center;
-  background:#f4f4f4;
+  font-family: Arial, sans-serif;
   margin:0;
   padding:0;
+  background:#f4f4f4;
 }
+
 header{
   background:#2c3e50;
   color:white;
-  padding:30px 0;
+  padding:20px 0;
+  text-align:center;
 }
-h1{
+
+header h1{
   margin:0;
-  font-size:40px;
+  font-size:45px;
 }
-p{
-  font-size:20px;
+
+nav{
+  background:#34495e;
+  display:flex;
+  justify-content:center;
 }
+
+nav a{
+  color:white;
+  padding:15px 20px;
+  text-decoration:none;
+  font-size:18px;
+}
+
+nav a:hover{
+  background:#2980b9;
+}
+
 section{
-  margin:40px 20px;
+  padding:40px 20px;
+  max-width:1000px;
+  margin:auto;
 }
+
+section h2{
+  color:#2c3e50;
+  text-align:center;
+}
+
+section img{
+  max-width:100%;
+  height:auto;
+  display:block;
+  margin:auto;
+  border-radius:10px;
+}
+
+section p{
+  font-size:18px;
+  line-height:1.6;
+  text-align:center;
+  margin-top:15px;
+}
+
+footer{
+  background:#2c3e50;
+  color:white;
+  text-align:center;
+  padding:20px 0;
+  margin-top:30px;
+}
+
 button{
   background:#3498db;
   color:white;
@@ -33,12 +81,6 @@ button{
   font-size:18px;
   border-radius:5px;
   cursor:pointer;
-}
-footer{
-  background:#2c3e50;
-  color:white;
-  padding:20px 0;
-  margin-top:40px;
 }
 </style>
 </head>
@@ -49,10 +91,33 @@ footer{
   <h1>Welcome to KAS Village</h1>
 </header>
 
-<section>
-  <p>This is the official free website for our village, KAS.</p>
-  <p>Discover our history, culture, and community!</p>
-  <button>Contact Us</button>
+<nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#history">History</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+  <h2>Discover KAS</h2>
+  <img src="https://i.ibb.co/7tV9L7F/village.jpg" alt="KAS Village">
+  <p>Explore the beauty, culture, and community of our beloved village, KAS.</p>
+</section>
+
+<section id="about">
+  <h2>About KAS</h2>
+  <p>KAS is a peaceful village with rich traditions and friendly people. We celebrate our culture and history with pride.</p>
+</section>
+
+<section id="history">
+  <h2>History of KAS</h2>
+  <p>The village of KAS has been home to generations of families. Its history reflects local traditions, agriculture, and community life.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p>Want to share news or events from KAS? Click the button below.</p>
+  <button>Contact Village Committee</button>
 </section>
 
 <footer>
